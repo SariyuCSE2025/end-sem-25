@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Feedback Form</title>
+</head>
+<body>
+
+    <h2>Student Feedback Form</h2>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <!-- Student Name -->
+        <label for="name">Student Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <!-- Course Name -->
+        <label for="course">Course Name:</label><br>
+        <input type="text" id="course" name="course" required><br><br>
+
+        <!-- Rating -->
+        <label for="rating">Rating:</label><br>
+        <select id="rating" name="rating" required>
+            <option value="">Select Rating</option>
+            <option value="1">1 - Poor</option>
+            <option value="2">2 - Fair</option>
+            <option value="3">3 - Good</option>
+            <option value="4">4 - Very Good</option>
+            <option value="5">5 - Excellent</option>
+        </select><br><br>
+
+        <!-- Comments -->
+        <label for="comments">Comments:</label><br>
+        <textarea id="comments" name="comments" rows="4" cols="40"></textarea><br><br>
+
+        <!-- File Upload -->
+        <label for="file">Upload File (optional):</label><br>
+        <input type="file" id="file" name="file"><br><br>
+
+        <!-- Submit -->
+        <button type="submit">Submit Feedback</button>
+
+    </form>
+
+</body>
+</html>
